@@ -1,0 +1,6 @@
+{
+    "version":  "3.0.0",
+    "url":  "https://raw.githubusercontent.com/simdesku/spj-pengadaan-releases/main/SPJ-Pengadaan-Offline_v3.0.0.zip",
+    "sha256":  "1f3dd8e4b543b754e0a6c397064cde4689927d8a6a8aa2ad47e503c0032542eb",
+    "notes":  "Rilis offline SPJ Desa v3.0.0 (lisensi Ed25519, SQLite lokal, updater.exe, python-docx)"
+}
